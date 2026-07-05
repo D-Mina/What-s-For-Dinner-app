@@ -1,0 +1,362 @@
+:root {
+  --brand: #ff5a36;
+  --brand-dark: #e64a27;
+  --brand-soft: #fff1ec;
+  --green-soft: #e7f7ec;
+  --green-text: #2fa85a;
+  --blue-soft: #eaf1ff;
+  --blue-text: #3d7bf0;
+}
+
+body {
+  background-color: #fdf8ef;
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    sans-serif;
+}
+
+/* Top navbar */
+.app-navbar {
+  background: #fff;
+  border-bottom: 1px solid #f0ece1;
+  min-height: 72px;
+}
+
+.app-logo {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--brand);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 1.2rem;
+}
+
+.app-title {
+  font-weight: 800;
+  font-size: 1.05rem;
+  line-height: 1.1;
+}
+
+.app-subtitle {
+  font-size: 0.78rem;
+  color: #8b8b8b;
+  margin-top: 2px;
+}
+
+.navbar-icon-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  color: #6c6c6c;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition:
+    background 0.15s ease,
+    color 0.15s ease;
+}
+
+.navbar-icon-btn:hover {
+  background: rgba(255, 90, 54, 0.1);
+  color: var(--brand-dark);
+}
+
+.navbar-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #fff;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+}
+
+/* Recipe card */
+.recipe-card {
+  border-radius: 20px;
+  overflow: hidden;
+  border: none;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+  background: #fff;
+}
+
+.recipe-img-wrap {
+  position: relative;
+  height: 100%;
+  min-height: 460px;
+}
+
+.recipe-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.rating-pill {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 30px;
+  padding: 6px 14px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.stats-card {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  right: 20px;
+  background: rgba(255, 255, 255, 0.97);
+  border-radius: 14px;
+  padding: 14px 10px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+.stat-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 4px;
+}
+
+.stat-icon.orange {
+  background: var(--brand-soft);
+  color: var(--brand);
+}
+
+.stat-icon.red {
+  background: #ffece9;
+  color: #ff5a4d;
+}
+
+.stat-icon.blue {
+  background: var(--blue-soft);
+  color: var(--blue-text);
+}
+
+.stat-label {
+  font-size: 0.72rem;
+  color: #9a9a9a;
+}
+
+.stat-value {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #222;
+}
+
+/* Right content */
+.badge-easy {
+  background: var(--green-soft);
+  color: var(--green-text);
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.78rem;
+}
+
+.badge-cuisine {
+  background: var(--blue-soft);
+  color: var(--blue-text);
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.78rem;
+}
+
+.icon-square-btn {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  border: none;
+  background: var(--brand-soft);
+  color: var(--brand);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.95rem;
+}
+
+.icon-square-btn:hover {
+  background: #ffe3d8;
+}
+
+.recipe-title {
+  font-weight: 800;
+  font-size: 1.7rem;
+  color: #1f1f1f;
+}
+
+.recipe-desc {
+  color: #8b8b8b;
+  font-size: 0.92rem;
+}
+
+.nav-pills .nav-link {
+  color: #9a9a9a;
+  border-bottom: 3px solid transparent;
+  border-radius: 0;
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding: 10px 14px;
+}
+
+.nav-pills .nav-link.active {
+  color: var(--brand);
+  background-color: transparent;
+  border-bottom: 3px solid var(--brand);
+}
+
+.ingredients-box {
+  background: var(--brand-soft);
+  border-radius: 16px;
+  padding: 18px 20px;
+}
+
+/* Tips list styles */
+.tips-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.tip-item {
+  position: relative;
+  background: #fffdfa;
+  border-radius: 12px;
+  padding: 16px 18px 16px 64px;
+  box-shadow: 0 6px 16px rgba(38, 28, 18, 0.03);
+  border-left: 6px solid transparent;
+}
+
+.tip-item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  bottom: 8px;
+  width: 10px;
+  background: linear-gradient(180deg, var(--brand), var(--brand-dark));
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+}
+
+.tip-icon {
+  position: absolute;
+  left: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--brand);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.12);
+}
+
+.tip-icon i {
+  font-family: "bootstrap-icons" !important;
+  font-style: normal !important;
+  font-weight: 400 !important;
+  speak: none;
+  line-height: 1;
+  font-size: 1rem;
+}
+
+.tip-text {
+  color: #3b3b3b;
+  font-size: 0.95rem;
+}
+
+.tip-item p {
+  margin: 0;
+}
+
+.ing-number {
+  width: 26px;
+  height: 26px;
+  min-width: 26px;
+  background-color: var(--brand);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-weight: 700;
+  font-size: 0.75rem;
+}
+
+.ing-row {
+  padding: 10px 0;
+  border-bottom: 1px solid #ffe1d3;
+  font-size: 0.92rem;
+  color: #3a3a3a;
+}
+
+.ing-row:last-child {
+  border-bottom: none;
+}
+
+.step-number {
+  width: 28px;
+  height: 28px;
+  min-width: 28px;
+  background-color: var(--brand);
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-weight: 700;
+  font-size: 0.8rem;
+}
+
+.nutrition-box {
+  background: var(--brand-soft);
+  border-radius: 14px;
+  padding: 16px;
+  text-align: center;
+}
+
+.btn-try-again {
+  background: var(--brand);
+  color: #fff;
+  font-weight: 700;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 20px;
+  width: auto;
+  max-width: 220px;
+  font-size: 0.95rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mt-4 {
+  text-align: left;
+}
+
+.btn-try-again:hover {
+  background: var(--brand-dark);
+  color: #fff;
+}
+
+.btn-try-again:active {
+  transform: scale(0.99);
+}
